@@ -1,0 +1,468 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nirjhar Kumari | Lead Business Analyst</title>
+
+<style>
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        font-family: "Inter", "Segoe UI", Arial, sans-serif;
+        background: #f3f5f7;
+        color: #252a31;
+        line-height: 1.42;
+        font-size: 10px;
+    }
+
+    .resume {
+        width: 210mm;
+        min-height: 297mm;
+        margin: 20px auto;
+        background: #ffffff;
+        padding: 15mm 16mm;
+        box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+    }
+
+    /* HEADER */
+    .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        padding-bottom: 12px;
+        border-bottom: 2px solid #202832;
+    }
+
+    .name {
+        font-size: 27px;
+        font-weight: 700;
+        letter-spacing: -0.7px;
+        color: #17202a;
+    }
+
+    .role {
+        margin-top: 3px;
+        font-size: 13px;
+        font-weight: 600;
+        color: #536779;
+    }
+
+    .contact {
+        text-align: right;
+        font-size: 9px;
+        line-height: 1.7;
+        color: #59636e;
+    }
+
+    .contact a {
+        color: inherit;
+        text-decoration: none;
+    }
+
+    /* SUMMARY */
+    .summary {
+        margin-top: 12px;
+        padding: 10px 12px;
+        background: #f5f7f8;
+        border-left: 3px solid #536779;
+        color: #444c54;
+        font-size: 9.5px;
+    }
+
+    /* LAYOUT */
+    .content {
+        display: grid;
+        grid-template-columns: 31% 69%;
+        gap: 22px;
+        margin-top: 15px;
+    }
+
+    .left {
+        border-right: 1px solid #e2e5e8;
+        padding-right: 15px;
+    }
+
+    .right {
+        padding-left: 1px;
+    }
+
+    /* SECTION */
+    .section {
+        margin-bottom: 16px;
+    }
+
+    .section-title {
+        font-size: 9px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 1.4px;
+        color: #536779;
+        margin-bottom: 8px;
+        padding-bottom: 4px;
+        border-bottom: 1px solid #dfe3e6;
+    }
+
+    /* SKILLS */
+    .skill {
+        margin-bottom: 6px;
+        font-size: 9.5px;
+        color: #3f474f;
+    }
+
+    /* CERTIFICATION */
+    .cert {
+        font-size: 9.5px;
+        color: #3f474f;
+    }
+
+    /* EDUCATION */
+    .education-title {
+        font-weight: 700;
+        font-size: 9.5px;
+        color: #30373e;
+    }
+
+    .education-detail {
+        margin-top: 3px;
+        font-size: 9px;
+        color: #606971;
+    }
+
+    /* EXPERIENCE */
+    .job {
+        margin-bottom: 15px;
+    }
+
+    .job-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 10px;
+    }
+
+    .job-title {
+        font-size: 12px;
+        font-weight: 700;
+        color: #202832;
+    }
+
+    .dates {
+        white-space: nowrap;
+        font-size: 8.5px;
+        color: #69737c;
+    }
+
+    .company {
+        margin-top: 1px;
+        font-size: 9px;
+        color: #536779;
+        font-weight: 600;
+    }
+
+    .location {
+        font-size: 8.5px;
+        color: #7a828a;
+        margin-bottom: 5px;
+    }
+
+    ul {
+        padding-left: 14px;
+    }
+
+    li {
+        margin-bottom: 4px;
+        color: #444b52;
+        font-size: 9.2px;
+    }
+
+    /* METRICS */
+    .metrics {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 5px;
+        margin: 7px 0 9px;
+    }
+
+    .metric {
+        border: 1px solid #e0e4e7;
+        padding: 6px 5px;
+        text-align: center;
+        background: #fafbfb;
+    }
+
+    .metric-number {
+        display: block;
+        font-size: 13px;
+        font-weight: 700;
+        color: #536779;
+    }
+
+    .metric-label {
+        display: block;
+        margin-top: 1px;
+        font-size: 7.5px;
+        color: #707980;
+    }
+
+    /* PRINT */
+    @media print {
+        body {
+            background: #fff;
+        }
+
+        .resume {
+            width: 210mm;
+            min-height: 297mm;
+            margin: 0;
+            box-shadow: none;
+            padding: 13mm 15mm;
+        }
+
+        @page {
+            size: A4;
+            margin: 0;
+        }
+    }
+
+    @media screen and (max-width: 800px) {
+        .resume {
+            width: 100%;
+            min-height: auto;
+            margin: 0;
+            padding: 25px;
+        }
+
+        .content {
+            grid-template-columns: 1fr;
+        }
+
+        .left {
+            border-right: none;
+            border-bottom: 1px solid #e2e5e8;
+            padding-right: 0;
+            padding-bottom: 12px;
+        }
+
+        .contact {
+            text-align: left;
+            margin-top: 10px;
+        }
+
+        .header {
+            flex-direction: column;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="resume">
+
+    <!-- HEADER -->
+    <header class="header">
+        <div>
+            <div class="name">Nirjhar Kumari</div>
+            <div class="role">Lead Business Analyst</div>
+        </div>
+
+        <div class="contact">
+            Bengaluru, Karnataka, India<br>
+            <a href="mailto:nirjhar2402k@gmail.com">nirjhar2402k@gmail.com</a><br>
+            <a href="https://www.linkedin.com/in/nirjhar-kumari" target="_blank">
+                linkedin.com/in/nirjhar-kumari
+            </a>
+        </div>
+    </header>
+
+
+    <!-- SUMMARY -->
+    <div class="summary">
+        Dynamic and results-oriented Lead Business Analyst with extensive experience
+        in the banking domain, specializing in risk management, process optimization,
+        and stakeholder engagement. Proven track record of delivering high-impact
+        solutions, aligning business goals with technical deliverables, and driving
+        operational efficiency. Adept at leading cross-functional teams, conducting
+        gap analyses, and ensuring compliance with regulatory standards. Recognized
+        for reducing project timelines, improving stakeholder satisfaction, and
+        delivering measurable business outcomes.
+    </div>
+
+
+    <div class="content">
+
+        <!-- LEFT COLUMN -->
+        <aside class="left">
+
+            <section class="section">
+                <div class="section-title">Top Skills</div>
+
+                <div class="skill">PostgreSQL</div>
+                <div class="skill">Tableau</div>
+                <div class="skill">UAT</div>
+            </section>
+
+
+            <section class="section">
+                <div class="section-title">Certification</div>
+
+                <div class="cert">
+                    Data Analytics Job Simulation
+                </div>
+            </section>
+
+
+            <section class="section">
+                <div class="section-title">Education</div>
+
+                <div class="education-title">
+                    Bachelor of Engineering
+                </div>
+
+                <div class="education-detail">
+                    Computer Science<br>
+                    RKDF Institute of Science &amp; Technology,<br>
+                    Hoshangabad Road, Misrod, Bhopal 462026<br>
+                    2014 – 2018
+                </div>
+            </section>
+
+        </aside>
+
+
+        <!-- RIGHT COLUMN -->
+        <main class="right">
+
+            <section class="section">
+
+                <div class="section-title">Experience</div>
+
+
+                <!-- LEAD BA -->
+                <div class="job">
+
+                    <div class="job-header">
+                        <div class="job-title">Lead Business Analyst</div>
+                        <div class="dates">Apr 2023 – Jul 2025</div>
+                    </div>
+
+                    <div class="company">
+                        Surya Software Systems Private Limited
+                    </div>
+
+                    <div class="location">
+                        Bengaluru, Karnataka, India
+                    </div>
+
+
+                    <div class="metrics">
+                        <div class="metric">
+                            <span class="metric-number">20%</span>
+                            <span class="metric-label">Efficiency Improvement</span>
+                        </div>
+
+                        <div class="metric">
+                            <span class="metric-number">30%</span>
+                            <span class="metric-label">Less Manual Work</span>
+                        </div>
+
+                        <div class="metric">
+                            <span class="metric-number">25%</span>
+                            <span class="metric-label">Faster Loan Approval</span>
+                        </div>
+                    </div>
+
+
+                    <ul>
+                        <li>Designed and implemented risk frameworks to comply with Basel III and other regulatory requirements, ensuring the bank's adherence to global standards.</li>
+
+                        <li>Led cross-functional teams of developers, testers, and business stakeholders to deliver end-to-end solutions for risk management, improving operational efficiency by 20%.</li>
+
+                        <li>Developed and optimized workflows for risk reporting, reducing manual intervention by 30% and improving data accuracy.</li>
+
+                        <li>Conducted training sessions for 30+ end-users on the newly implemented risk management system, ensuring seamless adoption and minimal disruption to operations.</li>
+
+                        <li>Collaborated with regulatory bodies to ensure compliance with evolving financial regulations, mitigating potential penalties and reputational risks.</li>
+
+                        <li>Implemented advanced analytics tools to enhance liquidity stress testing, enabling real-time scenario analysis and better decision-making.</li>
+
+                        <li>Streamlined credit risk assessment processes, reducing loan approval times by 25% and improving customer satisfaction.</li>
+
+                        <li>Designed dashboards and reporting tools for senior management, providing actionable insights into credit, market, and operational risks.</li>
+
+                        <li>Facilitated workshops with stakeholders to gather requirements for risk management solutions, ensuring alignment with business objectives and regulatory mandates.</li>
+                    </ul>
+
+                </div>
+
+
+                <!-- SENIOR BA -->
+                <div class="job">
+
+                    <div class="job-header">
+                        <div class="job-title">Senior Business Analyst</div>
+                        <div class="dates">Apr 2021 – Mar 2023</div>
+                    </div>
+
+                    <div class="company">
+                        Surya Software Systems Private Limited
+                    </div>
+
+                    <div class="location">
+                        Bengaluru, Karnataka, India
+                    </div>
+
+                    <ul>
+                        <li>Implemented behavioral analysis models to predict customer behavior, enabling the bank to design targeted financial products and improve customer retention by 15%.</li>
+
+                        <li>Optimized liquidity management processes, reducing funding costs by 10% through better cash flow forecasting and allocation.</li>
+
+                        <li>Mentored junior analysts, fostering a culture of knowledge sharing and professional growth within the team.</li>
+
+                        <li>Introduced automation in UAT processes, reducing testing time by 40% and ensuring faster go-to-market for banking applications.</li>
+                    </ul>
+
+                </div>
+
+
+                <!-- TEST ENGINEER -->
+                <div class="job">
+
+                    <div class="job-header">
+                        <div class="job-title">Senior Software Test Engineer</div>
+                        <div class="dates">Apr 2019 – Mar 2021</div>
+                    </div>
+
+                    <div class="company">
+                        Surya Software Systems Private Limited
+                    </div>
+
+                    <div class="location">
+                        Bengaluru, Karnataka, India
+                    </div>
+
+                    <ul>
+                        <li>Designed and executed 200+ test cases, performing functional, regression, and cross-browser testing to ensure 100% platform compatibility and enhanced user experience.</li>
+
+                        <li>Validated backend data using SQL queries, ensuring accuracy in financial reporting and calculations.</li>
+                    </ul>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</div>
+
+</body>
+</html>
+```
